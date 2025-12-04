@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Inicio</title>
+  </head>
+
+  <body style="margin:0; display:flex; flex-direction:column; align-items:center; justify-content:center; height:100vh; background:#ffffff; font-style:italic; font-size:1.25rem;">
+
+    <audio id="bg-audio" autoplay muted>
+      <source src="lalaland.mp3" type="audio/mpeg">
+    </audio>
+
+    <script>
+      window.addEventListener("load", () => {
+        const audio = document.getElementById("bg-audio");
+        audio.muted = false;
+        audio.play().catch(() => {});
+      });
+    </script>
+
+    <div id="text-area" style="text-align:center; margin-bottom:20px;">
+      <p style="margin:0; text-align:left;">Hola mi niña, soy yo de nuevo.</p>
+      <p style="margin:0; margin-top:10px; text-align:left;">Lamento no poder pasar ni siquiera un día en contacto 0.</p>
+      <p style="margin:0; margin-top:10px; text-align:left;">Lamento llegar a un punto que me tengas que pedir que te deje en paz.</p>
+      <p style="margin:0; margin-top:10px; text-align:left;">Hice esto realmente con la mano en el corazon, por favor leelo.</p>
+    </div>
+
+    <br>
+
+    <div id="buttons" style="display:flex; flex-direction:column; gap:12px; align-items:center; justify-content:center;">
+      <button style="font-style:italic; font-size:1.25rem; padding:10px 18px; border-radius:12px; border:1px solid #e0e0e0; background:linear-gradient(180deg,#fff7f0,#ffeedd); box-shadow:0 6px 18px rgba(0,0,0,0.08); cursor:pointer; transition:transform .12s ease, box-shadow .12s ease; width:180px;"
+      onclick="window.location.href='capitulouno.html'">
+        Siguiente
+      </button>
+    </div>
+
+    <script>
+      const buttons = document.querySelectorAll('#buttons button');
+      buttons.forEach(b=>{
+        b.addEventListener('mouseover', ()=> b.style.transform='translateY(-3px)');
+        b.addEventListener('mouseout', ()=> b.style.transform='translateY(0)');
+        b.addEventListener('mousedown', ()=> b.style.boxShadow='0 4px 10px rgba(0,0,0,0.12)');
+        b.addEventListener('mouseup', ()=> b.style.boxShadow='0 6px 18px rgba(0,0,0,0.08)');
+      });
+    </script>
+
+  </body>
+</html>
